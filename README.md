@@ -1,6 +1,9 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Have+a+nice+day!;We're+beautiful+like+diamonds+in+the+sky!;)
 
-- Here is my blog: [kingpoem 的王国🏰](https://kingpoem.github.io/)
+- Focused on AI Infra, particularly AI Compilers and Operators.
+- Daily driver: macOS.
+- Currently diving into UALink research.
+- Here is my blog: [kingpoem 的王国🏰](https://kingpoem.github.io/).
 
 <!-- [![wakatime](https://wakatime.com/badge/user/018ee227-d057-4ba2-808e-8aec95136b2d.svg)](https://wakatime.com/@018ee227-d057-4ba2-808e-8aec95136b2d) -->
 
